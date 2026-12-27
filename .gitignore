@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+# Footage, plans and demos that are not for sharing
+private/

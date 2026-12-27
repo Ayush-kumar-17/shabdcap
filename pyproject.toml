@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shabdcap"
+version = "0.1.0"
+description = "Word-by-word captions for vertical video, in Hindi and English, from one command."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Ayush Kumar" }]
+keywords = ["captions", "subtitles", "hindi", "hinglish", "reels", "shorts", "ffmpeg", "video"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Natural Language :: Hindi",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.optional-dependencies]
+transcribe = ["faster-whisper>=1.0"]
+
+[project.urls]
+Homepage = "https://github.com/Ayush-kumar-17/shabdcap"
+
+[project.scripts]
+shabdcap = "shabdcap.cli:main"
+
+[tool.setuptools]
+packages = ["shabdcap"]
